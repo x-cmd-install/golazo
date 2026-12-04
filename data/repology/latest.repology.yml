@@ -33,6 +33,17 @@
     - contact@rafaelrc.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: golazo
+  visiblename: golazo
+  version: 0.26.0
+  origversion: null
+  status: outdated
+  summary: Minimal TUI app to keep up with live & recent football/soccer matches written in Go
+  maintainers:
+    - contact@rafaelrc.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: golazo
   visiblename: golazo
