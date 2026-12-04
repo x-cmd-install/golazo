@@ -38,7 +38,7 @@ x install golazo
 
 ## 流行度
 
-- **Star**: 899 · **Fork**: 61 · **开放 issue**: 56 · **贡献者**: 15
+- **Star**: 899 · **Fork**: 60 · **开放 issue**: 56 · **贡献者**: 15
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install golazo
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-03 | 1 | 2 | 1 | 1 | 1 | 3 |
-| last180d | 2026-06-05 | 10 | 31 | 2 | 12 | 3 | 160 |
-| 360d | 2025-12-07 | 36 | 124 | 2 | 52 | 4 | 709 |
-| last720d | 2024-12-12 | 36 | 124 | 2 | 52 | 4 | 838 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-05 | 1 | 1 | 1 | 0 | 1 | 3 |
+| last180d | 2026-06-07 | 10 | 31 | 2 | 12 | 3 | 160 |
+| 360d | 2025-12-09 | 36 | 124 | 2 | 52 | 4 | 709 |
+| last720d | 2024-12-14 | 36 | 124 | 2 | 52 | 4 | 838 |
 
 ## Release 资产
 
@@ -66,6 +66,14 @@ x install golazo
 | [golazo-windows-amd64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-amd64.exe) | 13.5 MiB | `native/win/x64` |
 | [golazo-windows-arm64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-arm64.exe) | 12.8 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/golazo) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.26.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 golazo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `golazo` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +83,4 @@ golazo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T21:28:15Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:38:42Z._
