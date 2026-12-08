@@ -14,11 +14,11 @@ x install golazo
 
 ## Code insight
 
-Total: **24,184** lines of code across **172** files in the top 5 languages.
+Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 23,319 | 3,238 | 3,736 | 162 |
+| Go | 24,738 | 3,471 | 3,901 | 172 |
 | Json | 557 | 0 | 2 | 3 |
 | Sh | 172 | 25 | 38 | 4 |
 | PowerShell | 92 | 17 | 19 | 1 |
@@ -33,27 +33,27 @@ Total: **24,184** lines of code across **172** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.33.0` (2026-09-07)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-07
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 899 · **Forks**: 60 · **Open issues**: 56 · **Contributors**: 15
+- **Stars**: 904 · **Forks**: 60 · **Open issues**: 56 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 124 · **Open PRs**: 2 · **Closed issues**: 52 · **Open issues**: 4 · **Commits**: 838
+- **Releases**: 36 · **Merged PRs**: 126 · **Open PRs**: 2 · **Closed issues**: 52 · **Open issues**: 4 · **Commits**: 857
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-07 | 1 | 0 | 1 | 0 | 1 | 1 |
-| last180d | 2026-06-09 | 10 | 31 | 2 | 11 | 3 | 59 |
-| 360d | 2025-12-11 | 36 | 124 | 2 | 52 | 4 | 561 |
-| last720d | 2024-12-16 | 36 | 124 | 2 | 52 | 4 | 838 |
+| 30d | 2026-11-08 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-09 | 0 | 2 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-09 | 0 | 2 | 1 | 0 | 1 | 18 |
+| last180d | 2026-06-11 | 9 | 29 | 2 | 9 | 3 | 76 |
+| 360d | 2025-12-13 | 36 | 126 | 2 | 52 | 4 | 578 |
+| last720d | 2024-12-18 | 36 | 126 | 2 | 52 | 4 | 857 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:20:16Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:09:04Z._
