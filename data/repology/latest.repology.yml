@@ -7,7 +7,7 @@
   status: newest
   summary: A minimalist TUI for following football / soccer matches in real-time
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - Apache-2.0
 - repo: aur
@@ -36,9 +36,9 @@
 - repo: nix_stable_26_11
   srcname: golazo
   visiblename: golazo
-  version: 0.26.0
+  version: 0.33.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Minimal TUI app to keep up with live & recent football/soccer matches written in Go
   maintainers:
     - contact@rafaelrc.com
@@ -47,9 +47,9 @@
 - repo: nix_unstable
   srcname: golazo
   visiblename: golazo
-  version: 0.26.0
+  version: 0.33.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Minimal TUI app to keep up with live & recent football/soccer matches written in Go
   maintainers:
     - contact@rafaelrc.com
