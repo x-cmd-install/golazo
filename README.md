@@ -38,7 +38,7 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 902 · **Forks**: 59 · **Open issues**: 56 · **Contributors**: 15
+- **Stars**: 902 · **Forks**: 58 · **Open issues**: 56 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-15 | 0 | 2 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-15 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last180d | 2026-06-17 | 5 | 16 | 2 | 4 | 1 | 72 |
-| 360d | 2025-12-19 | 36 | 121 | 2 | 52 | 4 | 516 |
-| last720d | 2024-12-24 | 36 | 126 | 2 | 52 | 4 | 857 |
+| 30d | 2026-11-15 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-16 | 0 | 2 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-16 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-18 | 5 | 14 | 2 | 4 | 1 | 72 |
+| 360d | 2025-12-20 | 36 | 117 | 2 | 52 | 4 | 516 |
+| last720d | 2024-12-25 | 36 | 126 | 2 | 52 | 4 | 857 |
 
 ## Release assets
 
@@ -66,6 +66,14 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 | [golazo-windows-amd64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-amd64.exe) | 13.5 MiB | `native/win/x64` |
 | [golazo-windows-arm64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-arm64.exe) | 12.8 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/golazo). **4** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.33.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `golazo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -75,4 +83,4 @@ Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:57:05Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:05Z._
