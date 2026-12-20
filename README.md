@@ -48,12 +48,12 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-20 | 0 | 2 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-20 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last180d | 2026-06-22 | 4 | 14 | 2 | 3 | 1 | 72 |
-| 360d | 2025-12-24 | 33 | 111 | 2 | 52 | 4 | 516 |
-| last720d | 2024-12-29 | 36 | 126 | 2 | 52 | 4 | 857 |
+| 30d | 2026-11-20 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-21 | 0 | 2 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-21 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-23 | 4 | 13 | 2 | 3 | 1 | 40 |
+| 360d | 2025-12-25 | 32 | 108 | 2 | 50 | 4 | 478 |
+| last720d | 2024-12-30 | 36 | 126 | 2 | 52 | 4 | 857 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:58Z._
