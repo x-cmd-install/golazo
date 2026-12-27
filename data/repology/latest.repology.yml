@@ -55,3 +55,27 @@
     - contact@rafaelrc.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: golazo
+  binname: golazo
+  visiblename: golazo
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: A minimalist TUI for following football / soccer matches in real-time
+  maintainers:
+    - lmartinez-dev@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: golazo-bin
+  binname: golazo-bin
+  visiblename: golazo-bin
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Terminal app for keeping up with live football/soccer. Check scores, match events, and stats from major leagues without leaving your terminal
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
