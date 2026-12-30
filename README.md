@@ -48,12 +48,12 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 2 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-30 | 0 | 2 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-30 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last180d | 2026-07-02 | 2 | 9 | 2 | 2 | 1 | 33 |
-| 360d | 2026-01-03 | 27 | 89 | 2 | 41 | 4 | 411 |
-| last720d | 2025-01-08 | 36 | 126 | 2 | 52 | 4 | 857 |
+| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 18 |
+| 90d | 2026-10-01 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last180d | 2026-07-03 | 2 | 9 | 2 | 2 | 1 | 33 |
+| 360d | 2026-01-04 | 26 | 85 | 2 | 40 | 4 | 411 |
+| last720d | 2025-01-09 | 36 | 126 | 2 | 52 | 4 | 857 |
 
 ## Release assets
 
@@ -66,14 +66,6 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 | [golazo-windows-amd64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-amd64.exe) | 13.5 MiB | `native/win/x64` |
 | [golazo-windows-arm64.exe](https://github.com/0xjuanma/golazo/releases/download/v0.33.0/golazo-windows-arm64.exe) | 12.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/golazo). **6** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.33.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `golazo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +75,4 @@ Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:49Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:02:16Z._
