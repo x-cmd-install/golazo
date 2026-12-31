@@ -38,7 +38,7 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 903 · **Forks**: 58 · **Open issues**: 56 · **Contributors**: 15
+- **Stars**: 904 · **Forks**: 58 · **Open issues**: 56 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **25,603** lines of code across **182** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 2 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 18 |
-| 90d | 2026-10-01 | 0 | 2 | 0 | 0 | 0 | 18 |
-| last180d | 2026-07-03 | 2 | 9 | 2 | 2 | 1 | 33 |
-| 360d | 2026-01-04 | 26 | 85 | 2 | 40 | 4 | 411 |
-| last720d | 2025-01-09 | 36 | 126 | 2 | 52 | 4 | 857 |
+| 30d | 2026-12-01 | 0 | 2 | 0 | 0 | 0 | 17 |
+| last60d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 18 |
+| 90d | 2026-10-02 | 0 | 2 | 0 | 0 | 0 | 18 |
+| last180d | 2026-07-04 | 2 | 8 | 2 | 2 | 1 | 33 |
+| 360d | 2026-01-05 | 25 | 85 | 2 | 40 | 4 | 411 |
+| last720d | 2025-01-10 | 36 | 126 | 2 | 52 | 4 | 857 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for golazo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:02:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:03:14Z._
